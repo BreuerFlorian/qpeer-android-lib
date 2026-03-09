@@ -1,0 +1,42 @@
+[versions]
+agp = "8.9.1"
+kotlin = "2.1.10"
+coroutines = "1.9.0"
+serialization = "1.7.3"
+libp2p = "1.2.2-RELEASE"
+security-crypto = "1.1.0-alpha06"
+zxing = "3.5.3"
+mlkit-barcode = "17.3.0"
+camerax = "1.4.1"
+lifecycle = "2.8.7"
+annotation = "1.9.1"
+
+[libraries]
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinx-coroutines-jdk8 = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-jdk8", version.ref = "coroutines" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
+
+libp2p = { module = "io.libp2p:jvm-libp2p", version.ref = "libp2p" }
+
+security-crypto = { module = "androidx.security:security-crypto", version.ref = "security-crypto" }
+annotation = { module = "androidx.annotation:annotation", version.ref = "annotation" }
+
+zxing-core = { module = "com.google.zxing:core", version.ref = "zxing" }
+
+mlkit-barcode = { module = "com.google.mlkit:barcode-scanning", version.ref = "mlkit-barcode" }
+camerax-core = { module = "androidx.camera:camera-core", version.ref = "camerax" }
+camerax-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camerax" }
+camerax-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camerax" }
+camerax-view = { module = "androidx.camera:camera-view", version.ref = "camerax" }
+
+lifecycle-runtime = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle" }
+
+# Testing
+junit = { module = "junit:junit", version = "4.13.2" }
+mockk = { module = "io.mockk:mockk", version = "1.13.13" }
+coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+
+[plugins]
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
